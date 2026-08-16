@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I am Congying (Alex) XU, obtaining my PhD from HKUST, and working with  [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). 
+Hi! I am Congying (Alex) XU, a PhD graduate from HKUST, where I work with  [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). 
  <!-- a Researcher at HKUST, working with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).  -->
 <!-- I obtained my PhD from HKUST, supervised by [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor).  -->
 I was a visiting scholar at CMU (Carnegie Mellon University), collaborating with [Prof. Christian Kästner](https://www.cs.cmu.edu/~ckaestne/index.html). 
