@@ -17,9 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Congying (Alex) XU. 
+Hi! I am Congying (Alex) XU, obtaining my PhD from HKUST, and working with  [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). 
  <!-- a Researcher at HKUST, working with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).  -->
-I obtained my PhD from HKUST, supervised by [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). 
+<!-- I obtained my PhD from HKUST, supervised by [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor).  -->
 I was a visiting scholar at CMU (Carnegie Mellon University), collaborating with [Prof. Christian Kästner](https://www.cs.cmu.edu/~ckaestne/index.html). 
 
 I am exploring research topics about **AI Coding** and  **Trustworthy AI Systems**. I have published papers in leading software engineering venues, including ICSE, FSE, ASE, TOSEM, TSE, EMSE, etc. 
