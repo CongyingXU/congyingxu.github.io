@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Congying Xu"
   avatar           : "images/congying@HKU.jpg"
-  bio              : "PhD @ HKUST"
+  bio              : "Researcher at Tencent Hunyuan"
   location         : "Hong Kong, China"
   employer         :
   pubmed           : 
@@ -65,6 +65,7 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/about-pre.md
   # - docs
   - google_scholar_crawler
   - "*.sublime-project"

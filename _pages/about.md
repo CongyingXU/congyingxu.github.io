@@ -17,13 +17,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I am Congying (Alex) XU, a PhD graduate from HKUST, where I work with  [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). 
- <!-- a Researcher at HKUST, working with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).  -->
-<!-- I obtained my PhD from HKUST, supervised by [Prof. Shing-Chi CHEUNG](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor).  -->
-I was a visiting scholar at CMU (Carnegie Mellon University), collaborating with [Prof. Christian Kästner](https://www.cs.cmu.edu/~ckaestne/index.html). 
+Hi! I’m Congying (Alex) XU, a **Researcher at Tencent Hunyuan**. My research focuses on **AI coding** and **trustworthy AI systems**.
 
-I am exploring research topics about **AI Coding** and  **Trustworthy AI Systems**. I have published papers in leading software engineering venues, including ICSE, FSE, ASE, TOSEM, TSE, EMSE, etc. 
-I serve the research community as a Program Committee member of ICSE 2027, and have contributed as a (shadow) reviewer or artifact evaluation committee member for venues such as FSE, ASE, ISSTA, ISSRE, TOSEM, and ASEJ. My work has received recognition including the IEEE TCSE Distinguished Paper Award (2020), and the CCF ChinaSoft Prototype Competition Second Prize (2020). 
+I earned my PhD at HKUST, where I worked with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and [Prof. Shing-Chi Cheung](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). As a visiting scholar at Carnegie Mellon University, I collaborated with [Prof. Christian Kästner](https://www.cs.cmu.edu/~ckaestne/index.html).
+
+My work has appeared in ICSE, FSE, ASE, TOSEM, TSE, and EMSE. I serve on the ICSE 2027 program committee and have contributed to FSE, ASE, ISSTA, ISSRE, TOSEM, and ASEJ as a reviewer, shadow reviewer, or artifact evaluator. I received the IEEE TCSE Distinguished Paper Award and second prize in the CCF ChinaSoft Prototype Competition in 2020. [CV](../docs/CV_CongyingXU_PhD_HKUST.pdf)
 <!-- Some of my research outcomes have demonstrated practical impact in industry, including supporting deployments or applications in HUA and other organizations. -->
 
 
@@ -35,9 +33,7 @@ I serve the research community as a Program Committee member of ICSE 2027, and h
 
 
 # 🔥 News
-- ✨ **I am officially on the job market (2026)**, seeking positions of **Research Scientist (Industry)** or **Research Faculty (Academia)**. <br>
-Here is my [[CV](../docs/CV_CongyingXU_PhD_HKUST.pdf)].
-If you know of a postion that might be a match, or would like to hear more about my work, please feel free to reach out (📧: congying.xu@connect.ust.hk)!
+- 2026.08: I joined **Tencent Hunyuan** as a Researcher.
 
 - 2026.03: 🎉 One paper "MR-Coupler: Automated Metamorphic Test Generation via Functional Coupling Analysis" has been accepted by FSE 2026!
 
@@ -49,13 +45,17 @@ If you know of a postion that might be a match, or would like to hear more about
 
 - 2025.12: 🎉 One paper "Towards Verifiably Safe Tool Use for LLM Agents" has been accepted by ICSE-NIER 2026!
 
-# 📖 Working/Education Experience
-<!-- - *2026.06 - now*, Researcher, **The Hong Kong University of Science and Technology** -->
-- *2022.09 - 2026.05*, PhD Degree, **The Hong Kong University of Science and Technology**.
+# 📖 Experience and Education
+{: #experience}
+
+- *2026.08 – Present*, Researcher, **Tencent Hunyuan**.
+- *2026.03 – 2026.07*, **The Hong Kong University of Science and Technology**, with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).<br>
+  Research Assistant (Mar–Jun 2026), then Postdoctoral Researcher (Jun–Jul 2026).
+- *2022.09 – 2026.05*, PhD, **The Hong Kong University of Science and Technology**.
   <!-- * Thesis: [Automated and Effective Metamorphic Testing: Relation Discovery, Deduction, and Generation](../docs/Thesis.pdf) -->
-- *2025.01 - 2025.06*, Visiting Scholar, **Carnegie Mellon University**.
-- *2019.09 - 2022.06*, Master Degree, **Fudan University**.
-- *2015.09 - 2019.06*, Bachelor Degree, **Yangzhou University**.
+- *2025.01 – 2025.06*, Visiting Scholar, **Carnegie Mellon University**.
+- *2019.09 – 2022.06*, Master’s degree, **Fudan University**.
+- *2015.09 – 2019.06*, Bachelor’s degree, **Yangzhou University**.
 
 
 # 📝 Projects and Publications 
