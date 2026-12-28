@@ -49,7 +49,7 @@ My work has appeared in ICSE, FSE, ASE, TOSEM, TSE, and EMSE. I serve on the ICS
 {: #experience}
 
 - *2026.08 – Present*, Researcher, **Tencent Hunyuan**.
-- *2026.03 – 2026.07*, Research Assistant (Mar–Jun), then Postdoctoral Researcher (Jun–Jul),<br>
+- *2026.03 – 2026.07*, Research Assistant & Postdoctoral Researcher,<br>
   **The Hong Kong University of Science and Technology**, with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).
 - *2025.01 – 2025.06*, Visiting Scholar, **Carnegie Mellon University**.
 
