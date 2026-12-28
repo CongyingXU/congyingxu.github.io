@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I’m Congying (Alex) XU, a **Researcher at Tencent Hunyuan**. My research focuses on **AI coding** and **trustworthy AI systems**.
+Hi! I’m Congying (Alex) XU, a **Researcher at Tencent Hunyuan**, focusing on **Agentic coding**.
 
 I earned my PhD at HKUST, where I worked with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and [Prof. Shing-Chi Cheung](https://cse.hkust.edu.hk/~scc/) (IEEE Fellow, Chair Professor). As a visiting scholar at Carnegie Mellon University, I collaborated with [Prof. Christian Kästner](https://www.cs.cmu.edu/~ckaestne/index.html).
 
