@@ -49,8 +49,8 @@ My work has appeared in ICSE, FSE, ASE, TOSEM, TSE, and EMSE. I serve on the ICS
 {: #experience}
 
 - *2026.08 – Present*, Researcher, **Tencent Hunyuan**.
-- *2026.03 – 2026.07*, **The Hong Kong University of Science and Technology**, with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).<br>
-  Research Assistant (Mar–Jun 2026), then Postdoctoral Researcher (Jun–Jul 2026).
+- *2026.03 – 2026.07*, Research Assistant (Mar–Jun), then Postdoctoral Researcher (Jun–Jul),<br>
+  **The Hong Kong University of Science and Technology**, with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).
 - *2022.09 – 2026.05*, PhD, **The Hong Kong University of Science and Technology**.
   <!-- * Thesis: [Automated and Effective Metamorphic Testing: Relation Discovery, Deduction, and Generation](../docs/Thesis.pdf) -->
 - *2025.01 – 2025.06*, Visiting Scholar, **Carnegie Mellon University**.
