@@ -45,15 +45,19 @@ My work has appeared in ICSE, FSE, ASE, TOSEM, TSE, and EMSE. I serve on the ICS
 
 - 2025.12: 🎉 One paper "Towards Verifiably Safe Tool Use for LLM Agents" has been accepted by ICSE-NIER 2026!
 
-# 📖 Experience and Education
+# 💼 Work Experience
 {: #experience}
 
 - *2026.08 – Present*, Researcher, **Tencent Hunyuan**.
 - *2026.03 – 2026.07*, Research Assistant (Mar–Jun), then Postdoctoral Researcher (Jun–Jul),<br>
   **The Hong Kong University of Science and Technology**, with [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).
+- *2025.01 – 2025.06*, Visiting Scholar, **Carnegie Mellon University**.
+
+# 🎓 Education
+{: #education}
+
 - *2022.09 – 2026.05*, PhD, **The Hong Kong University of Science and Technology**.
   <!-- * Thesis: [Automated and Effective Metamorphic Testing: Relation Discovery, Deduction, and Generation](../docs/Thesis.pdf) -->
-- *2025.01 – 2025.06*, Visiting Scholar, **Carnegie Mellon University**.
 - *2019.09 – 2022.06*, Master’s degree, **Fudan University**.
 - *2015.09 – 2019.06*, Bachelor’s degree, **Yangzhou University**.
 

@@ -6,8 +6,11 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Experience"
+  - title: "Work Experience"
     url: "/#experience"
+
+  - title: "Education"
+    url: "/#education"
 
   - title: "Projects and Publications"
     url: "/#-projects-and-publications"
