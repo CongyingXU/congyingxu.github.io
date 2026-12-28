@@ -33,6 +33,8 @@ My work has appeared in ICSE, FSE, ASE, TOSEM, TSE, and EMSE. I serve on the ICS
 
 
 # 🔥 News
+- 2026.12: 🎉 Our paper “Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions” was accepted to **ICSE 2027** (Research Track). [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/) and I are co-corresponding authors.
+
 - 2026.08: I joined **Tencent Hunyuan** as a Researcher.
 
 - 2026.03: 🎉 One paper "MR-Coupler: Automated Metamorphic Test Generation via Functional Coupling Analysis" has been accepted by FSE 2026!
@@ -65,6 +67,10 @@ My work has appeared in ICSE, FSE, ASE, TOSEM, TSE, and EMSE. I serve on the ICS
 # 📝 Projects and Publications 
 
 ### LLM Agent Safety and Reliability
+
+- ``ICSE 2027`` *Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions* [[Preprint]](https://arxiv.org/pdf/2607.02294)<br>
+Zimo Ji<sup>∗</sup>, Zekai Zhang<sup>∗</sup>, **Congying Xu**<sup>†</sup>, Yujia Tian, Zongjie Li, Yudong Gao, Shuai Wang<sup>†</sup>, Shing-Chi Cheung<br>
+<small>∗ Equal contribution · † Co-corresponding authors</small>
 
 <!-- - ``To Appear`` *Discovering Silent Failures in LLM Agents via Metamorphic Testing* -->
 - ``ICSE-NIER 2026`` *Towards Verifiably Safe Tool Use for LLM Agents* [[Paper]](https://dl.acm.org/doi/10.1145/3786582.3786839) <br>
